@@ -1,4 +1,4 @@
-### Error Handling
+## Error Handling
 
 When an error occurs, all API requests return a 4xx status code and the following error payload:
 
@@ -11,22 +11,17 @@ When an error occurs, all API requests return a 4xx status code and the followin
 
 ---
 
-
-
-### API Authentication
+## API Authentication
 
 All requests must send a valid **access token** in the HTTP header `Authorization` with this format: `Bearer {access-token}`. An example header would look like this:
 
     Authorization: Bearer 0271b072-80bc-4231-9a73-1f11472fa7fd
 If the API request does not include a valid access token, the REST api returns `403 Forbidden`.
 
-
-
 ---
 
 
-
-### API: send {amout} to {address} 
+## API: send {amout} to {address} 
 
 Send `amount` of $IMU tokens to the specified address.
 
@@ -47,7 +42,7 @@ Success: `200 OK`
 
 
 
-### API: balance {address}
+## API: balance {address}
 
 
 Get the current $IMU balance of an address
@@ -69,7 +64,7 @@ Success: `200 OK`
 
 
 
-### API: create wallet {passphrase}
+## API: create wallet {passphrase}
 
 
 Send `amount` of $IMU tokens to the specified address.
