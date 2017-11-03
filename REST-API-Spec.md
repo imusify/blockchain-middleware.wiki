@@ -21,7 +21,7 @@ If the API request does not include a valid access token, the REST api returns `
 ---
 
 
-## API: send {amout} to {address} 
+## API: send {amount} to {address} 
 
 Send `amount` of $IMU tokens to the specified address.
 
