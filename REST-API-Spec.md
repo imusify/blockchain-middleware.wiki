@@ -83,15 +83,12 @@ Create a new wallet.
 **Request**
 
     POST /wallets/create
-    {
-      password: string  # minimum 10 characters
-    }
 
 **Response**
 
 Success: `200 OK`
 
     {
-      address: string,
-      privateKey: string
+      address: string
+      wif: string
     }
