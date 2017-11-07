@@ -1,10 +1,15 @@
 #### Table of Contents
 
+General
+
 * [Error Handling](#error-handling)
 * [API Authentication](#api-authentication)
-* [API: create wallet)
-* [API: Get $IMU balance of an address](#api-get-imu-balance-of-an-address)
-* [API: send {amount} $IMU to {address}](#api-send-amount-imu-to-address)
+
+API Requests
+
+* [Create wallet](#create-wallet)
+* [Get $IMU balance of an address](#get-imu-balance-of-an-address)
+* [Send {amount} $IMU to {address}](#send-amount-imu-to-address)
 
 ---
 
@@ -30,7 +35,9 @@ If the API request does not include a valid access token, the REST api returns `
 
 ---
 
-## API: create wallet {passphrase}
+# API Calls
+
+## Create wallet
 
 Create a new wallet.
 
@@ -49,7 +56,7 @@ Success: `200 OK`
 
 ---
 
-## API: Get $IMU balance of an address
+## Get $IMU balance of an address
 
 
 Get the current $IMU balance of an address
@@ -71,7 +78,7 @@ Success: `200 OK`
 ---
 
 
-## API: send {amount} $IMU to {address} 
+## Send {amount} $IMU to {address} 
 
 Send `amount` of $IMU tokens to the specified address.
 
