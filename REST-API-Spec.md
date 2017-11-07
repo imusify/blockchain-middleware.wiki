@@ -4,7 +4,7 @@
 * [API Authentication](#api-authentication)
 * [API: send {amount} $IMU to {address}](#api-send-amount-imu-to-address)
 * [API: Get $IMU balance of an address](#api-get-imu-balance-of-an-address)
-* [API: create wallet {passphrase}](https://github.com/imusify/blockchain-middleware/wiki/REST-API-Spec/_edit#api-create-wallet-passphrase)
+* [API: create wallet {passphrase}](#api-create-wallet-passphrase)
 
 ---
 
