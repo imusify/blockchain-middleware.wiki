@@ -78,8 +78,7 @@ Success: `200 OK`
 
 ## API: create wallet {passphrase}
 
-
-Send `amount` of $IMU tokens to the specified address.
+Create a new wallet.
 
 **Request**
 
