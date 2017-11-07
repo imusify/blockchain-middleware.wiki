@@ -2,9 +2,9 @@
 
 * [Error Handling](#error-handling)
 * [API Authentication](#api-authentication)
-* [API: send {amount} $IMU to {address}](#api-send-amount-imu-to-address)
+* [API: create wallet)
 * [API: Get $IMU balance of an address](#api-get-imu-balance-of-an-address)
-* [API: create wallet {passphrase}](#api-create-wallet-passphrase)
+* [API: send {amount} $IMU to {address}](#api-send-amount-imu-to-address)
 
 ---
 
@@ -30,27 +30,24 @@ If the API request does not include a valid access token, the REST api returns `
 
 ---
 
+## API: create wallet {passphrase}
 
-## API: send {amount} $IMU to {address} 
-
-Send `amount` of $IMU tokens to the specified address.
+Create a new wallet.
 
 **Request**
 
-    POST /imu/send
-    {
-      amount: int,
-      address: string
-    }
+    POST /wallets/create
+
 **Response**
 
 Success: `200 OK`
 
-
+    {
+      address: string
+      wif: string
+    }
 
 ---
-
-
 
 ## API: Get $IMU balance of an address
 
@@ -71,24 +68,23 @@ Success: `200 OK`
     }
 
 
-
 ---
 
 
+## API: send {amount} $IMU to {address} 
 
-## API: create wallet {passphrase}
-
-Create a new wallet.
+Send `amount` of $IMU tokens to the specified address.
 
 **Request**
 
-    POST /wallets/create
-
+    POST /imu/send
+    {
+      amount: int,
+      address: string
+    }
 **Response**
 
 Success: `200 OK`
 
-    {
-      address: string
-      wif: string
-    }
+
+
