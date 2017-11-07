@@ -1,3 +1,13 @@
+#### Table of Contents
+
+* [Error Handling](#error-handling)
+* [API Authentication](#api-authentication)
+* [API: send {amount} $IMU to {address}](#api-send-amount-imu-to-address)
+* [API: Get $IMU balance of an address](#api-get-imu-balance-of-an-address)
+* [API: create wallet {passphrase}](https://github.com/imusify/blockchain-middleware/wiki/REST-API-Spec/_edit#api-create-wallet-passphrase)
+
+---
+
 ## Error Handling
 
 When an error occurs, all API requests return a 4xx status code and the following error payload:
@@ -21,7 +31,7 @@ If the API request does not include a valid access token, the REST api returns `
 ---
 
 
-## API: send {amount} to {address} 
+## API: send {amount} $IMU to {address} 
 
 Send `amount` of $IMU tokens to the specified address.
 
@@ -42,7 +52,7 @@ Success: `200 OK`
 
 
 
-## API: balance {address}
+## API: Get $IMU balance of an address
 
 
 Get the current $IMU balance of an address
