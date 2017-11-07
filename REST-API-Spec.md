@@ -50,11 +50,13 @@ Get the current $IMU balance of an address
 **Request**
 
     GET /imu/balance/{address}
+
 **Response**
 
 Success: `200 OK`
 
     {
+      address: string
       balance: int
     }
 
@@ -71,10 +73,11 @@ Send `amount` of $IMU tokens to the specified address.
 
 **Request**
 
-    POST /wallet/create
+    POST /wallets/create
     {
-      password: string
+      password: string  # minimum 10 characters
     }
+
 **Response**
 
 Success: `200 OK`
