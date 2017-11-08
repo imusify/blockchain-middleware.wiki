@@ -44,6 +44,9 @@ Create a new wallet.
 **Request**
 
     POST /wallets/create
+    {
+      password: string  # minimum 8 characters
+    }
 
 **Response**
 
@@ -51,7 +54,7 @@ Success: `200 OK`
 
     {
       address: string
-      wif: string
+      encrypted_key: string
     }
 
 ---
