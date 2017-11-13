@@ -54,7 +54,7 @@ Success: `200 OK`
 
     {
       address: string
-      nep2_key: string
+      nep2_key: string  # nep2 encrypted private key
     }
 
 ---
