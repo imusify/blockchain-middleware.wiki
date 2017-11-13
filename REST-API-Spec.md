@@ -75,6 +75,7 @@ Success: `200 OK`
     {
       address: string
       balance: int
+      updatedAt: int  # timestamp in seconds
     }
 
 
