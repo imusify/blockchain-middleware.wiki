@@ -9,7 +9,7 @@ API Requests
 
 * [Create wallet](#create-wallet)
 * [Get $IMU balance of an address](#get-imu-balance-of-an-address)
-* [Send {amount} $IMU to {address}](#send-amount-imu-to-address)
+* [Reward {address} with $IMU](#reward-address-with-imu)
 
 ---
 
@@ -82,15 +82,14 @@ Success: `200 OK`
 ---
 
 
-## Send {amount} $IMU to {address} 
+## Reward {address} with $IMU
 
-Send `amount` of $IMU tokens to the specified address.
+Reward the specified address with $IMU
 
 **Request**
 
-    POST /imu/send
+    POST /imu/reward
     {
-      amount: int,
       address: string
     }
 **Response**
